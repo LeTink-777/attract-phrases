@@ -1,5 +1,6 @@
 import { Ear, Layers, MessageSquareQuote, Quote, Timer, TriangleAlert } from "lucide-react";
 import { HeroForm } from "@/components/HeroForm";
+import { Faq } from "@/components/Faq";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SITE } from "@/lib/site";
 import { LOCKED_GROUPS } from "@/lib/content";
@@ -132,6 +133,7 @@ export default function HomePage() {
             {SITE.owner.fullName}. ИНН {SITE.owner.inn}. {SITE.owner.status}.
           </p>
         </section>
+        <Faq />
       </main>
       <SiteFooter />
     </>
